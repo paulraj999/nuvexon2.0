@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NUVEXON — Next-generation software engineering, AI systems, and digital product innovation studio." />
+  <meta name="theme-color" content="#070B14" />
+  <title>NUVEXON | Engineering Tomorrow's Digital Systems</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="NUVEXON Home">
+        <img src="./assets/images/nuvexon-logo.svg" alt="NUVEXON Logo" class="brand-logo" width="160" height="36" />
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Solutions</a>
+        <a href="#projects" class="nav-link">Work</a>
+        <a href="#team" class="nav-link">Team</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle color theme" title="Switch Theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Start a Project</a>
+        <button class="hamburger" id="hamburger" aria-label="Open Menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="badge reveal">
+          <span class="badge-dot"></span>
+          Next-Generation Tech &amp; AI Studio
+        </div>
+        <h1 class="hero-title reveal">
+          Building Intelligent Systems for the <span class="gradient-text">Modern Web</span>
+        </h1>
+        <p class="hero-subtitle reveal">
+          NUVEXON engineers high-performance web applications, AI-powered workflows, and resilient cloud architectures designed to scale with clarity and speed.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#projects" class="btn btn-primary btn-lg">
+            Explore Our Work
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <a href="#team" class="btn btn-outline btn-lg">Meet the Team</a>
+        </div>
+
+        <div class="hero-metrics reveal">
+          <div class="metric-item">
+            <span class="metric-value" data-target="40" data-suffix="+">0</span>
+            <span class="metric-label">Projects Shipped</span>
+          </div>
+          <div class="metric-divider" aria-hidden="true"></div>
+          <div class="metric-item">
+            <span class="metric-value" data-target="99" data-suffix=".9%">0</span>
+            <span class="metric-label">Uptime Reliability</span>
+          </div>
+          <div class="metric-divider" aria-hidden="true"></div>
+          <div class="metric-item">
+            <span class="metric-value" data-target="12" data-suffix="+">0</span>
+            <span class="metric-label">Core Technologies</span>
+          </div>
+          <div class="metric-divider" aria-hidden="true"></div>
+          <div class="metric-item">
+            <span class="metric-value" data-target="24" data-suffix="/7">0</span>
+            <span class="metric-label">Engineering Support</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <span class="section-eyebrow">About NUVEXON</span>
+            <h2 class="section-title">Precision Engineering Meets Human-Centered Design</h2>
+            <p class="section-desc">
+              Founded by a focused team of computer science innovators, designers, and systems builders, NUVEXON turns ambitious ideas into reliable, production-grade software.
+            </p>
+            <p class="section-desc">
+              We strip away bloat and focus on clean architecture, fast execution, and measurable outcomes—whether launching an AI-driven platform, crafting a brand-defining web experience, or automating enterprise operations.
+            </p>
+            <ul class="feature-list">
+              <li>
+                <span class="check-icon" aria-hidden="true">&#10003;</span>
+                Modular, maintainable codebases built for long-term scale
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">&#10003;</span>
+                Sub-second load times and mobile-first responsive design
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">&#10003;</span>
+                Security-first engineering with transparent milestone delivery
+              </li>
+            </ul>
+          </div>
+
+          <div class="about-cards reveal">
+            <div class="glass-card stat-card">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                </svg>
+              </div>
+              <h3>Rapid Prototyping</h3>
+              <p>From concept wireframes to interactive production builds in weeks, not quarters.</p>
+            </div>
+            <div class="glass-card stat-card">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </div>
+              <h3>Resilient Architecture</h3>
+              <p>Clean APIs, automated testing, and zero-downtime deployment pipelines.</p>
+            </div>
+            <div class="glass-card stat-card">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </div>
+              <h3>Global-Ready Performance</h3>
+              <p>Optimized assets, semantic accessibility, and edge-friendly static &amp; dynamic delivery.</p>
+            </div>
+            <div class="glass-card stat-card">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <h3>Design Systems</h3>
+              <p>Cohesive visual identities, component libraries, and fluid micro-interactions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services / Solutions Section -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-eyebrow">Our Solutions</span>
+          <h2 class="section-title">End-to-End Digital Capabilities</h2>
+          <p class="section-desc">
+            Tailored engineering and creative services built to solve real operational and product challenges.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card glass-card reveal">
+            <div class="service-number">01</div>
+            <h3>Full-Stack Web Engineering</h3>
+            <p>Custom web applications, portals, and progressive web apps crafted with clean standards and responsive ergonomics.</p>
+            <div class="tag-row">
+              <span class="tag">HTML5 / CSS3</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">REST APIs</span>
+            </div>
+          </article>
+
+          <article class="service-card glass-card reveal">
+            <div class="service-number">02</div>
+            <h3>AI &amp; Data Intelligence</h3>
+            <p>Applied machine learning pipelines, predictive analytics dashboards, and intelligent workflow automation.</p>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">ML Models</span>
+              <span class="tag">Automation</span>
+            </div>
+          </article>
+
+          <article class="service-card glass-card reveal">
+            <div class="service-number">03</div>
+            <h3>UI/UX &amp; Brand Systems</h3>
+            <p>High-contrast interfaces, interactive prototypes, motion identity, and conversion-focused product design.</p>
+            <div class="tag-row">
+              <span class="tag">Design Systems</span>
+              <span class="tag">Prototyping</span>
+              <span class="tag">Motion</span>
+            </div>
+          </article>
+
+          <article class="service-card glass-card reveal">
+            <div class="service-number">04</div>
+            <h3>Cloud &amp; DevOps Delivery</h3>
+            <p>Automated CI/CD workflows, GitHub Pages &amp; cloud hosting, performance audits, and security hardening.</p>
+            <div class="tag-row">
+              <span class="tag">CI/CD</span>
+              <span class="tag">Cloud</span>
+              <span class="tag">Optimization</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects / Work Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header-flex reveal">
+          <div>
+            <span class="section-eyebrow">Selected Work</span>
+            <h2 class="section-title">Featured NUVEXON Builds</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI &amp; Data</button>
+            <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web Apps</button>
+            <button class="filter-btn" data-filter="design" role="tab" aria-selected="false">UI/UX</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card glass-card reveal" data-category="ai">
+            <div class="project-visual visual-1">
+              <span class="project-cat">AI &amp; Data</span>
+              <div class="visual-mockup">
+                <div class="mock-bar"></div>
+                <div class="mock-grid">
+                  <div class="mock-box tall"></div>
+                  <div class="mock-box"></div>
+                  <div class="mock-box"></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>NuvexPulse Analytics</h3>
+              <p>Real-time telemetry and anomaly detection dashboard for monitoring distributed IoT and cloud workloads.</p>
+              <button class="text-link project-detail-btn"
+                data-title="NuvexPulse Analytics"
+                data-category="AI & Data"
+                data-summary="Real-time telemetry and anomaly detection platform built to process high-throughput operational metrics with sub-second alerting."
+                data-stack="JavaScript, WebSockets, Python, Time-Series DB"
+                data-impact="Reduced incident detection time by 64% across pilot deployments.">
+                View Case Study &rarr;
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" data-category="web">
+            <div class="project-visual visual-2">
+              <span class="project-cat">Web Apps</span>
+              <div class="visual-mockup">
+                <div class="mock-bar"></div>
+                <div class="mock-lines">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>CloudMesh Portal</h3>
+              <p>Unified client workspace featuring role-based access, live document tracking, and automated invoice exports.</p>
+              <button class="text-link project-detail-btn"
+                data-title="CloudMesh Portal"
+                data-category="Web Apps"
+                data-summary="A lightweight, zero-bloat enterprise client portal designed for distributed teams to manage deliverables and approvals in one place."
+                data-stack="HTML5, CSS3, Vanilla JS, REST API"
+                data-impact="Achieved a 98/100 Lighthouse performance score and cut onboarding time in half.">
+                View Case Study &rarr;
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" data-category="design">
+            <div class="project-visual visual-3">
+              <span class="project-cat">UI/UX</span>
+              <div class="visual-mockup">
+                <div class="mock-circles">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="mock-bar short"></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Aether Design System</h3>
+              <p>Multi-theme component architecture and accessible token framework powering modern SaaS interfaces.</p>
+              <button class="text-link project-detail-btn"
+                data-title="Aether Design System"
+                data-category="UI/UX"
+                data-summary="Comprehensive dark/light design token system and interactive component library built for WCAG AA contrast compliance."
+                data-stack="CSS Custom Properties, SVG Systems, Accessibility Audits"
+                data-impact="Accelerated UI feature delivery across 6 product teams by 3x.">
+                View Case Study &rarr;
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section (Uses Actual 4 Uploaded Team Photographs) -->
+    <section class="section section-alt" id="team">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-eyebrow">Leadership &amp; Core Team</span>
+          <h2 class="section-title">The Minds Behind NUVEXON</h2>
+          <p class="section-desc">
+            A dedicated four-member leadership team combining software architecture, AI engineering, product design, and strategic execution.
+          </p>
+        </div>
+
+        <div class="team-grid">
+          <!-- Member 1 -->
+          <article class="team-card glass-card reveal">
+            <div class="team-photo-wrap">
+              <img
+                src="./assets/images/team-1.jpg"
+                alt="NUVEXON Core Team Member 1"
+                class="team-photo"
+                loading="lazy"
+              />
+            </div>
+            <div class="team-info">
+              <span class="team-role">Co-Founder &amp; Product Lead</span>
+              <h3 class="team-name">Team Member 01</h3>
+              <p class="team-bio">Drives product strategy, user research, and human-centered design systems across NUVEXON platforms.</p>
+              <div class="team-socials">
+                <a href="#contact" aria-label="Connect via Email" title="Email">Email</a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" title="GitHub">GitHub</a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" title="LinkedIn">LinkedIn</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Member 2 -->
+          <article class="team-card glass-card reveal">
+            <div class="team-photo-wrap">
+              <img
+                src="./assets/images/team-2.jpg"
+                alt="NUVEXON Core Team Member 2"
+                class="team-photo"
+                loading="lazy"
+              />
+            </div>
+            <div class="team-info">
+              <span class="team-role">Chief Technology Officer</span>
+              <h3 class="team-name">Team Member 02</h3>
+              <p class="team-bio">Architects scalable backend systems, AI pipelines, and high-reliability cloud infrastructure.</p>
+              <div class="team-socials">
+                <a href="#contact" aria-label="Connect via Email" title="Email">Email</a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" title="GitHub">GitHub</a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" title="LinkedIn">LinkedIn</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Member 3 -->
+          <article class="team-card glass-card reveal">
+            <div class="team-photo-wrap">
+              <img
+                src="./assets/images/team-3.jpg"
+                alt="NUVEXON Core Team Member 3"
+                class="team-photo"
+                loading="lazy"
+              />
+            </div>
+            <div class="team-info">
+              <span class="team-role">Head of Design &amp; Experience</span>
+              <h3 class="team-name">Team Member 03</h3>
+              <p class="team-bio">Crafts clean visual languages, responsive interfaces, and intuitive digital brand experiences.</p>
+              <div class="team-socials">
+                <a href="#contact" aria-label="Connect via Email" title="Email">Email</a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" title="GitHub">GitHub</a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" title="LinkedIn">LinkedIn</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Member 4 -->
+          <article class="team-card glass-card reveal">
+            <div class="team-photo-wrap">
+              <img
+                src="./assets/images/team-4.jpg"
+                alt="NUVEXON Core Team Member 4"
+                class="team-photo"
+                loading="lazy"
+              />
+            </div>
+            <div class="team-info">
+              <span class="team-role">Founder &amp; Creative Director</span>
+              <h3 class="team-name">Team Member 04</h3>
+              <p class="team-bio">Leads creative direction, front-end innovation, and end-to-end digital execution for NUVEXON.</p>
+              <div class="team-socials">
+                <a href="#contact" aria-label="Connect via Email" title="Email">Email</a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" title="GitHub">GitHub</a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" title="LinkedIn">LinkedIn</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq">
+      <div class="container container-narrow">
+        <div class="section-header text-center reveal">
+          <span class="section-eyebrow">FAQ</span>
+          <h2 class="section-title">Common Questions</h2>
+        </div>
+
+        <div class="accordion reveal" id="faqAccordion">
+          <div class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false">
+              <span>What types of projects does NUVEXON build?</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-content">
+              <p>We specialize in custom web applications, AI-integrated dashboards, responsive company platforms, and scalable UI design systems tailored to startups and growing enterprises.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false">
+              <span>How long does a typical project take?</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-content">
+              <p>Focused web platforms and prototypes typically ship in 2 to 4 weeks, while full-stack custom applications and AI integrations run 6 to 10 weeks with weekly milestone demos.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false">
+              <span>Do you provide post-launch support and maintenance?</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-content">
+              <p>Yes. Every NUVEXON deployment includes clean documentation, version-controlled handoff, and optional ongoing performance monitoring and feature iterations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <span class="section-eyebrow">Get In Touch</span>
+            <h2 class="section-title">Let's Build Something Remarkable</h2>
+            <p class="section-desc">
+              Have an idea, product roadmap, or technical challenge? Send us a message and our team will respond within 24 hours.
+            </p>
+            <div class="contact-details">
+              <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <a href="mailto:hello@nuvexon.com" class="contact-value">hello@nuvexon.com</a>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Coimbatore, Tamil Nadu, India</span>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Availability</span>
+                <span class="contact-value">Mon &ndash; Sat, 9:00 AM &ndash; 7:00 PM IST</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form glass-card reveal" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required minlength="2" />
+              <span class="error-msg" id="nameError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@company.com" required />
+              <span class="error-msg" id="emailError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="service">Project Type</label>
+              <select id="service" name="service">
+                <option value="web">Full-Stack Web Engineering</option>
+                <option value="ai">AI &amp; Data Intelligence</option>
+                <option value="design">UI/UX &amp; Brand Systems</option>
+                <option value="cloud">Cloud &amp; DevOps</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Project Details</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your goals, timeline, and vision..." required minlength="10"></textarea>
+              <span class="error-msg" id="messageError"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand" aria-label="NUVEXON Home">
+          <img src="./assets/images/nuvexon-logo.svg" alt="NUVEXON Logo" class="brand-logo" width="145" height="32" />
+        </a>
+        <p class="footer-tagline">Engineering intelligent, resilient digital products for ambitious teams.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <a href="#about">About</a>
+        <a href="#services">Solutions</a>
+        <a href="#projects">Work</a>
+        <a href="#team">Team</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Connect</h4>
+        <a href="#contact">Contact Us</a>
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> NUVEXON. All rights reserved.</p>
+      <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr; Top</button>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card glass-card">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <span class="section-eyebrow" id="modalCategory"></span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalSummary"></p>
+      <div class="modal-meta">
+        <div>
+          <strong>Tech Stack</strong>
+          <p id="modalStack"></p>
+        </div>
+        <div>
+          <strong>Measured Impact</strong>
+          <p id="modalImpact"></p>
+        </div>
+      </div>
+      <a href="#contact" class="btn btn-primary" id="modalCta">Discuss a Similar Build</a>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./js/main.js" defer></script>
+</body>
+</html>

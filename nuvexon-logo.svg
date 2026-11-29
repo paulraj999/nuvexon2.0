@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" fill="none" role="img" aria-label="NUVEXON Logo">
+  <defs>
+    <linearGradient id="nvx-grad" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="nvx-text" x1="58" y1="12" x2="210" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="44" height="44" rx="12" fill="url(#nvx-grad)" fill-opacity="0.14" stroke="url(#nvx-grad)" stroke-width="2.2"/>
+  <path d="M14 33V15L34 33V15" stroke="url(#nvx-grad)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="34" cy="15" r="2.6" fill="#38BDF8"/>
+  <text x="58" y="31" fill="url(#nvx-text)" font-family="Space Grotesk, Inter, system-ui, -apple-system, sans-serif" font-weight="700" font-size="22" letter-spacing="3.5">NUVEXON</text>
+</svg>
